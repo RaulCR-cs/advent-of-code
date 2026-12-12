@@ -8,5 +8,13 @@ python run.py 1
 
 Puzzle text and inputs aren't committed (`inputs/` is git-ignored), as the Advent of Code rules ask.
 
+## Project layout
+```
+run.py            runs one day: python run.py <day>
+days/template.py  the starting point for each day
+days/dayNN.py     one file per day
+inputs/           my puzzle inputs, not committed
+```
+
 ## Next steps
 - [ ] Day 1
