@@ -6,7 +6,7 @@ cp days/template.py days/day01.py
 python run.py 1
 ```
 
-Puzzle text and inputs aren't committed (`inputs/` is git-ignored), as the Advent of Code rules ask.
+I don't commit the puzzle text or my inputs (`inputs/` is git-ignored), because the Advent of Code rules ask you not to.
 
 ## Project layout
 ```
